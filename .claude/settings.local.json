@@ -17,7 +17,16 @@
       "Bash(pnpm build:*)",
       "Bash(code --uninstall-extension:*)",
       "Bash(ls:*)",
-      "Read(//c/Users/dbiss/.vscode/extensions/**)"
+      "Read(//c/Users/dbiss/.vscode/extensions/**)",
+      "Bash(pnpm run check-types:*)",
+      "Bash(chmod:*)",
+      "Bash(python fix_provider.py:*)",
+      "Bash(cat:*)",
+      "Bash(node rebuild-and-install.js:*)",
+      "Bash(pnpm run vsix:*)",
+      "Bash(pnpm run rebuild-install:*)",
+      "Bash(python:*)",
+      "Bash(node -e:*)"
     ],
     "deny": [],
     "ask": []
