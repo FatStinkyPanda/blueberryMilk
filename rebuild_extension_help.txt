@@ -1,0 +1,4 @@
+If you make changes to the code in the future, you can rebuild and reinstall by running:
+cd "c:\Users\dbiss\Desktop\Projects\Forks\kilocode-main\kilocode-main"
+pnpm vsix
+code --install-extension bin/kilo-code-4.106.0.vsix

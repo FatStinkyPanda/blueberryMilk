@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd idle detection and auto-prompt features to Kilocode\n\nThis commit adds a comprehensive idle detection system and auto-prompt functionality to Kilocode.\n\nFeatures Added:\n- Idle Detection Service: Monitors when the AI model becomes idle after completing tasks\n- Notification System: Shows VSCode notifications when idle state is detected\n- Auto-Prompt Feature: Automatically reads and sends text files from a designated folder when idle\n- Configuration Settings: Four new settings to control idle detection behavior\n\nNew Files:\n- src/services/idle-detection/IdleDetectionService.ts: Core idle detection service\n- IDLE_DETECTION_FEATURES.md: Comprehensive documentation for the new features\n\nModified Files:\n- src/package.json: Added four new configuration settings for idle detection\n- src/core/webview/ClineProvider.ts: Integrated idle detection service with task lifecycle\n\nConfiguration Settings:\n- kilo-code.idleDetection.enabled (default: false)\n- kilo-code.idleDetection.idleTimeoutMs (default: 5000ms, range: 1000-300000ms)\n- kilo-code.idleDetection.enableNotifications (default: true)\n- kilo-code.idleDetection.autoPromptFolder (default: \".kilocode-prompts\")\n\nImplementation Details:\n- Event-driven architecture using EventEmitter\n- Integrated with ClineProvider task lifecycle events\n- Proper resource cleanup in dispose methods\n- Comprehensive logging for debugging\n- Configuration hot-reload support\n\nUse Cases:\n- Queue up multiple tasks in text files for batch processing\n- Get notified when Kilocode is ready for the next request\n- Automate repetitive task workflows\n- Hands-free operation for sequential task execution\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push:*)",
+      "Bash(node --version:*)",
+      "Bash(pnpm --version:*)",
+      "Bash(npm install:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm vsix:*)",
+      "Bash(code --install-extension:*)",
+      "Bash(code --list-extensions:*)",
+      "Bash(git commit:*)",
+      "Bash(pnpm build:*)",
+      "Bash(code --uninstall-extension:*)",
+      "Bash(ls:*)",
+      "Read(//c/Users/dbiss/.vscode/extensions/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
